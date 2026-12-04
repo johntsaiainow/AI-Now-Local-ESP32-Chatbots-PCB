@@ -322,7 +322,7 @@
 
 (rectangle (start -3.175 6.35) (end 3.175 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) 
 
-(symbol "MAX98357A_Breakout_1_1" (pin input line (at -6.35 5.08 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 2.54 0) (length 2.54) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 0.0 0) (length 2.54) (name "LRCLK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -2.54 0) (length 2.54) (name "SD_MODE" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -5.08 0) (length 2.54) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin output line (at 6.35 -1.27 180) (length 2.54) (name "OUTP" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin output line (at 6.35 1.27 180) (length 2.54) (name "OUTN" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 8.89 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+(symbol "MAX98357A_Breakout_1_1" (pin input line (at -6.35 5.08 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 2.54 0) (length 2.54) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 0.0 0) (length 2.54) (name "LRCLK" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -2.54 0) (length 2.54) (name "SD_MODE" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -5.08 0) (length 2.54) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))   (pin power_in line (at 0.0 8.89 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
 
 (symbol "Switch:SW_Push" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
 
@@ -546,9 +546,7 @@
 
 (label "I2C_SCL" (at 224.79 44.45 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "27157245-ed75-457c-a89f-cf47fb3c08fc")) 
 
-(label "SPK+" (at 224.79 119.38 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "49eb7147-bc7d-4a8d-940e-4d03a7ce5790")) 
 
-(label "SPK-" (at 224.79 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cbaa2d8a-a4f2-4b45-8df0-4bfbe2158a9b")) 
 
 (label "AMP_DIN" (at 193.04 154.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f905647-77a6-4f2a-8494-b80054372dd4")) 
 
@@ -558,9 +556,7 @@
 
 (global_label "+3V3" (shape passive) (at 193.04 162.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d13373e-5bc5-4d0d-afaf-d5874123fa60")) 
 
-(label "SPK+" (at 205.74 161.29 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "365683f7-a9c4-46a8-a8fe-aadb737c2c06")) 
 
-(label "SPK-" (at 205.74 158.75 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "66fb0f21-4a10-4de6-a4e5-150458297006")) 
 
 (global_label "+3V3" (shape passive) (at 199.39 151.13 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c495ba28-8815-4937-b3ba-375485650a58")) 
 
@@ -704,29 +700,15 @@
 
 (property "ki_locked" "" (at 219.71 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b324721d-6723-4439-9002-fd2bdd9f6774")) (pin "2" (uuid "270f9c2f-04f4-463d-ba48-5213ab286742")) (pin "3" (uuid "223aa1a1-a62e-4551-b06d-b08864a75ab7")) (pin "4" (uuid "2d2294a9-3677-415d-a28e-4733041471cb")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "J4") (unit 1))))) 
 
-(symbol (lib_id "Connector:Conn_01x02_Pin") (at 219.71 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "78930181-4a04-42ca-b378-916701b3a164") 
-
-(property "Reference" "J5" (at 222.25 118.11 0) (effects (font (size 1.27 1.27)) (justify left))) 
-
-(property "Value" "SPK" (at 222.25 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left))) 
-
-(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
-
-(property "Datasheet" "" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
-
-(property "Description" "Generic connector, single row, 01x02, script generated" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
-
-(property "ki_locked" "" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "267b634b-ef1d-43a1-ac03-fa1520e89fe4")) (pin "2" (uuid "fc2d75a5-43a8-4113-b0df-a99d124d8e63")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "J5") (unit 1))))) 
-
 (symbol (lib_id "AI_Now:MAX98357A_Breakout") (at 199.39000000000001 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "99ffd251-9edc-4a37-a35d-6b350e60ea51") 
 
 (property "Reference" "U1" (at 201.93 158.75 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
 (property "Value" "MAX98357A" (at 201.93 161.29000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "AI_Now:Adafruit_3006_Mono" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Datasheet" "" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8e76b47c-ccc5-4989-9e29-ffc3830f1c3f")) (pin "2" (uuid "069154c6-305f-415f-8cfc-153df1521947")) (pin "3" (uuid "71357550-83ec-48c4-b8da-e2d9648467dc")) (pin "4" (uuid "f12c47cb-7820-4831-8d3c-cb99666d39e8")) (pin "5" (uuid "8261938e-5852-499b-ac0e-1bc1e4a2c189")) (pin "8" (uuid "e4a399f3-1dc5-4459-afc5-dff5a95341c3")) (pin "9" (uuid "26dac3ef-d4d7-4100-b9cf-c88543936838")) (pin "6" (uuid "61a52551-283b-436f-b00c-3802e9665a73")) (pin "7" (uuid "72c760f6-aa9a-4657-94f2-6fc5a135b3c8")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "U1") (unit 1))))) 
+(property "Datasheet" "" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "5" (uuid "8e76b47c-ccc5-4989-9e29-ffc3830f1c3f")) (pin "6" (uuid "069154c6-305f-415f-8cfc-153df1521947")) (pin "7" (uuid "71357550-83ec-48c4-b8da-e2d9648467dc")) (pin "3" (uuid "f12c47cb-7820-4831-8d3c-cb99666d39e8")) (pin "4" (uuid "8261938e-5852-499b-ac0e-1bc1e4a2c189"))   (pin "1" (uuid "61a52551-283b-436f-b00c-3802e9665a73")) (pin "2" (uuid "72c760f6-aa9a-4657-94f2-6fc5a135b3c8")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "U1") (unit 1))))) 
 
 (symbol (lib_id "Switch:SW_Push") (at 279.4 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9bb06a1d-00ac-4e7c-94f6-7f1e8bae31d9") 
 
