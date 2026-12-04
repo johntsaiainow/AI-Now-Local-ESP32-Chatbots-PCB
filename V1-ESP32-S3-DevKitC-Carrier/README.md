@@ -45,7 +45,7 @@ Global power labels and local signal labels join the DevKit sockets to the perip
 
 - `J3` mic header: 1 `+3V3`, 2 `GND`, 3 `MIC_WS`, 4 `MIC_BCLK`, 5 `MIC_DIN`, 6 `GND` (L/R held low). Confirm against the actual mic breakout before ordering.
 - `J4` OLED: 1 `+3V3`, 2 `GND`, 3 `I2C_SDA`, 4 `I2C_SCL`. `R1`/`R2` are 4.7 kΩ pull-ups. Remove them if the display module already has pull-ups.
-- `U1` MAX98357A: DIN/BCLK/LRCLK from the candidate GPIOs, `SD_MODE` strapped to `+3V3`, `GAIN` left open, `OUTP`/`OUTN` to `J5`. `SPK-` is not grounded.
+- `U1` MAX98357A: DIN is GPIO7. BCLK and LRCLK are shared with the microphone (`MIC_BCLK` GPIO5, `MIC_WS` GPIO4) because the firmware I2S driver has one clock pair. `SD_MODE` is strapped to `+3V3`, `GAIN` is open, `OUTP`/`OUTN` go to `J5`. `SPK-` is not grounded. The shared BCLK copper is not joined yet.
 - `C1`/`C2` are 100 nF on `+3V3`.
 - Buttons are active-low to `GND`, including wake on GPIO0.
 

@@ -532,9 +532,9 @@
 
 (label "AMP_DIN" (at 193.675 154.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f905647-77a6-4f2a-8494-b80054372dd4")) 
 
-(label "AMP_BCLK" (at 193.675 157.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6eb1b8d-17b2-4c97-ba2c-afd920960ce3")) 
+(label "MIC_BCLK" (at 193.675 157.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6eb1b8d-17b2-4c97-ba2c-afd920960ce3")) 
 
-(label "AMP_LRCLK" (at 193.675 160.02 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f2eef759-37b8-40fc-bdb2-fd07aa1e4655")) 
+(label "MIC_WS" (at 193.675 160.02 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f2eef759-37b8-40fc-bdb2-fd07aa1e4655")) 
 
 (global_label "+3V3" (shape passive) (at 193.675 162.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d13373e-5bc5-4d0d-afaf-d5874123fa60")) 
 
@@ -576,9 +576,9 @@
 
 (label "AMP_DIN" (at 34.29 69.85 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "eb5bb3c2-e35d-4648-b2ee-fcb70e6461c0")) 
 
-(label "AMP_BCLK" (at 34.29 72.39 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a9550c7c-f6b1-49fd-846c-ad9e6fcddc17")) 
+(label "MIC_BCLK" (at 34.29 72.39 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a9550c7c-f6b1-49fd-846c-ad9e6fcddc17")) 
 
-(label "AMP_LRCLK" (at 34.29 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1c356cba-9385-4a20-9612-6646fb4875b2")) 
+(label "MIC_WS" (at 34.29 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1c356cba-9385-4a20-9612-6646fb4875b2")) 
 
 (global_label "+5V" (shape passive) (at 34.29 105.41 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ce459d04-3ce0-4137-bd57-18c99caf4ef8")) 
 

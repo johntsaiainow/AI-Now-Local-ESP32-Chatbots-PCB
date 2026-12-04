@@ -34,6 +34,12 @@ These are other products. Do not copy them onto the V1 carrier.
 | `src/boards/box_audio.h` | SCLK 14 or 17, LRCK 13 or 45 | DIN 12 or 16, DOUT 45 or 15 | Two BOX variants, plus MCLK |
 | M5 boards | owned by M5Unified | not a DevKit header map | Do not install a second I2S driver |
 
+## Clock decision, 2026-12-04
+
+The firmware I2S driver uses one controller, so mic and speaker clocks cannot be separate nets. The carrier now ties amplifier BCLK/LRCLK to `MIC_BCLK` (GPIO5) and `MIC_WS` (GPIO4). DIN stays GPIO6. DOUT stays GPIO7.
+
+A pin header, not a build env, is at `ESP32-Local-AI-Chatbot/src/boards/devkitc1_pins.h`. It is not selected by PlatformIO. OLED init is not written, so this is not a flashable target yet.
+
 ## Do not do yet
 
 - Do not retarget V1 to CrowPanel or BOX pins.
