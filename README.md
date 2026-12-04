@@ -1,16 +1,42 @@
-# AI-Now Local ESP32 Chatbots PCB
+<h1 align="center"><img src="docs/branding/banner.svg" alt="AI-Now Local ESP32 Chatbots PCB" width="100%"></h1>
 
-**An expandable family of ESP32-based AI voice terminal PCBs, engineered for the independent AI-Now Local AI Chatbot firmware.**
+<p align="center"><strong>Purpose-built boards for local AI voice terminals.</strong><br>
+<em>Five hardware families. One independently developed firmware companion.</em></p>
 
-[![Hardware](https://img.shields.io/badge/Hardware-ESP32%20Family-blue)](https://www.espressif.com/)
-[![EDA](https://img.shields.io/badge/EDA-KiCad-green)](https://www.kicad.org/)
-[![Status](https://img.shields.io/badge/Status-Planning%20%2F%20Design-yellow)](#development-status)
+<p align="center">
+  <a href="https://www.espressif.com/"><img alt="Hardware: ESP32 family" src="https://img.shields.io/badge/hardware-ESP32_family-146a83"></a>
+  <a href="https://www.kicad.org/"><img alt="EDA: KiCad" src="https://img.shields.io/badge/EDA-KiCad-c19c61"></a>
+  <a href="#five-main-hardware-families"><img alt="Board families: V1 to V5" src="https://img.shields.io/badge/boards-V1_to_V5-24465b"></a>
+  <a href="#development-status"><img alt="Status: engineering in progress" src="https://img.shields.io/badge/status-engineering_in_progress-398594"></a>
+</p>
 
-> **Project status:** This README defines the proposed hardware family, naming system, design requirements, and release process. It does **not** claim that the V1–V5 family schematics, PCB layouts, Gerbers, firmware ports, or production tests have been completed.
->
-> One independent design snapshot is published under [`xiaozhi_s3_dualmic/`](xiaozhi_s3_dualmic/README.md). It is not a V1 fabrication release.
->
-> **Firmware independence:** This is hardware for **[AI-Now ESP32 Local AI Chatbot](https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot)**, a separately developed firmware project. **No XiaoZhi firmware is used, forked, or required.** External breadboard guides may be used only as electrical reference material after verification.
+<p align="center">
+  <a href="V1-ESP32-S3/README.md">V1 Carrier</a> ·
+  <a href="xiaozhi_s3_dualmic/README.md">Dual-Mic Snapshot</a> ·
+  <a href="#five-main-hardware-families">Board Families</a> ·
+  <a href="https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot">Osiris Firmware</a> ·
+  <a href="#roadmap">Roadmap</a>
+</p>
+
+---
+
+This repository is the **hardware companion to [Osiris (AI-Now ESP32 Local AI Chatbot)](https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot)**. It documents ESP32 voice-terminal PCBs; the firmware and host-side AI services live separately. **No XiaoZhi firmware is used, forked, or required.**
+
+## Start here
+
+| What you want to see | Where to go | Current state |
+|---|---|---|
+| The standard voice carrier | [V1 ESP32-S3-DevKitC-1](V1-ESP32-S3/README.md) | Two-layer, 44-pin carrier specification and mechanical baseline; not fabrication-ready |
+| A KiCad schematic and routed board example | [Independent S3 dual-mic snapshot](xiaozhi_s3_dualmic/README.md) | Published engineering snapshot, separate from the V1–V5 plan; not a fabrication release |
+| How the platform will expand | [V1–V5 family matrix](#five-main-hardware-families) | Proposed families spanning compact voice endpoints through advanced and cellular variants |
+
+<p align="center">
+  <a href="xiaozhi_s3_dualmic/README.md"><img src="xiaozhi_s3_dualmic/images/pcb-3d.png" alt="KiCad 3D render of the independent ESP32-S3 dual-mic board" width="680"></a><br>
+  <em>KiCad preview: independent dual-mic engineering snapshot, not the V1 carrier.</em>
+</p>
+
+> [!IMPORTANT]
+> Neither the V1 mechanical baseline nor the independent dual-mic snapshot is ready to order. Refer to each design’s status notes before using its files.
 
 ## Contents
 
@@ -27,7 +53,7 @@
 11. [Verification and Acceptance](#verification-and-acceptance)
 12. [Contribution and Documentation Rules](#contribution-and-documentation-rules)
 13. [Roadmap](#roadmap)
-14. [References, License, and Maintainers](#references-license-and-maintainers)
+14. [References, License, Contributing and Maintainers](#references-license-contributing-and-maintainers)
 
 ## Vision and Scope
 
@@ -451,7 +477,7 @@ A checkmark means **required for future acceptance**, not that testing has passe
 
 ## Development Status
 
-**Architecture and documentation planning.** No PCB design or firmware compatibility test is represented as completed by this README. Each subvariant will have an independent status in its `board.yaml` and release documentation.
+**V1–V5 engineering and planning.** The V1 carrier has a documented mechanical baseline. The independent dual-mic snapshot is published separately and does not establish V1–V5 fabrication or firmware readiness. Each subvariant will have its own status in its `board.yaml` and release documentation.
 
 ## References, License, Contributing and Maintainers
 
@@ -494,4 +520,5 @@ Contributions are welcome! Please open an issue to discuss proposed schematic ch
 
 ---
 
-*Five hardware families. Many future subvariants. One independently engineered AI-Now voice platform.*
+<p align="center"><img src="docs/branding/logo.svg" alt="AI-Now ESP32 PCB emblem" width="69"><br>
+<em>Five hardware families. Many future subvariants. One independently engineered AI-Now voice platform.</em></p>
