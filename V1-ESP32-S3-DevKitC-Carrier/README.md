@@ -62,6 +62,7 @@ Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same
 - Test points: `TP1` +3V3, `TP2` GND, `TP3` EN.
 - DRC is clean for the placed nets, but this is not a fabrication release.
 - `U1` footprint is a placeholder header.
+- GPIO comparison is in `docs/GPIO-Mapping.md`. Firmware has no DevKitC-1 target, so the candidate nets were not changed.
 - Physical DevKit check still required.
 - Power budget is not measured.
 - No Gerbers.
