@@ -49,6 +49,8 @@ Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same
 
 ## Not done
 
+- Antenna keepout is a provisional box past pin 22, between the sockets. It is not a measured Espressif keepout.
+- Test points: `TP1` +3V3, `TP2` GND, `TP3` EN.
 - DRC is clean for the placed nets, but this is not a fabrication release.
 - `U1` footprint is a placeholder header.
 - Physical DevKit check still required.
