@@ -6,7 +6,9 @@
 [![EDA](https://img.shields.io/badge/EDA-KiCad-green)](https://www.kicad.org/)
 [![Status](https://img.shields.io/badge/Status-Planning%20%2F%20Design-yellow)](#development-status)
 
-> **Project status:** This README defines the proposed hardware family, naming system, design requirements, and release process. It does **not** claim that schematics, PCB layouts, Gerbers, firmware ports, or production tests have been completed.
+> **Project status:** This README defines the proposed hardware family, naming system, design requirements, and release process. It does **not** claim that the V1–V5 family schematics, PCB layouts, Gerbers, firmware ports, or production tests have been completed.
+>
+> One independent design snapshot is published under [`xiaozhi_s3_dualmic/`](xiaozhi_s3_dualmic/README.md). It is not a V1 fabrication release.
 >
 > **Firmware independence:** This is hardware for **[AI-Now ESP32 Local AI Chatbot](https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot)**, a separately developed firmware project. **No XiaoZhi firmware is used, forked, or required.** External breadboard guides may be used only as electrical reference material after verification.
 
