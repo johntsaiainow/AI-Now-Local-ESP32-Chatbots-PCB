@@ -3193,6 +3193,104 @@
 			)
 		)
 	)
+	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
+		(layer "F.Cu")
+		(uuid "aa0106e5-f767-4916-b568-cb7c0fe4c32c")
+		(at 12 80)
+		(descr "SMD pad as test Point, diameter 1.5mm")
+		(tags "test point SMD pad")
+		(property "Reference" "TP4"
+			(at 0 -1.648 0)
+			(layer "F.SilkS")
+			(uuid "df8ad89a-4372-48a1-959d-41a6068fbd8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TestPoint_Pad_D1.5mm"
+			(at 0 1.75 0)
+			(layer "F.Fab")
+			(uuid "bd63ee48-4a53-41ce-9f1d-e4ce2bbaee53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ddb8d9b-4a6f-4e73-b4e3-16a4311cb5fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "810e48b7-3682-411d-98a5-a1d48d8a1e2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0 0.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "188606f7-41cf-4150-b22a-1b8f5885c87d")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c1a41909-dd0d-4698-8873-fe0292742945")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -1.65 0)
+			(layer "F.Fab")
+			(uuid "e27ec8d6-1f94-40cd-a4aa-0963d435fbb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd circle
+			(at 0 0)
+			(size 1.5 1.5)
+			(layers "F.Cu" "F.Mask")
+			(net "+5V")
+			(uuid "8a03cd79-fadf-4c81-9b59-724c470e191a")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "dacc360e-9521-4e89-8318-715cbbb3bbf2")
@@ -5210,6 +5308,30 @@
 		(uuid "a967c49b-1036-47f4-bc84-c1e0470227ee")
 	)
 	(segment
+		(start 20.4 66.8)
+		(end 20.4 80)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "21d22ce6-754b-4a96-80d6-76234d107f78")
+	)
+	(segment
+		(start 22 66.8)
+		(end 20.4 66.8)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "25e47109-387e-4ef6-be76-f206dda74576")
+	)
+	(segment
+		(start 20.4 80)
+		(end 12 80)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "327c4f94-9f72-45fa-a3a9-7bf31a84d6d5")
+	)
+	(segment
 		(start 80 47.78)
 		(end 72 55.78)
 		(width 0.2)
@@ -5364,7 +5486,7 @@
 				(xy 3.230306 79.647989) (xy 3.199501 79.881979) (xy 3.1995 79.881995) (xy 1 79.881995) (xy 1 66.420943)
 				(xy 11.8995 66.420943) (xy 11.8995 66.579056) (xy 11.940423 66.731783) (xy 11.940426 66.73179) (xy 12.019475 66.868709)
 				(xy 12.019481 66.868717) (xy 12.063181 66.912417) (xy 12.096666 66.97374) (xy 12.0995 67.000098)
-				(xy 12.0995 71.352727) (xy 12.126793 71.454587) (xy 12.17952 71.545913) (xy 12.254087 71.62048)
+				(xy 12.0995 71.247273) (xy 12.0995 71.352727) (xy 12.126793 71.454587) (xy 12.17952 71.545913) (xy 12.254087 71.62048)
 				(xy 12.345413 71.673207) (xy 12.447273 71.7005) (xy 12.447275 71.7005) (xy 48.252725 71.7005) (xy 48.252727 71.7005)
 				(xy 48.354587 71.673207) (xy 48.445913 71.62048) (xy 48.52048 71.545913) (xy 48.573207 71.454587)
 				(xy 48.6005 71.352727) (xy 48.6005 59.127273) (xy 48.573207 59.025413) (xy 48.52048 58.934087) (xy 48.445913 58.85952)
