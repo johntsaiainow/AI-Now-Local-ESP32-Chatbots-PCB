@@ -4389,6 +4389,61 @@
 		(layer "Edge.Cuts")
 		(uuid "8c0eb5dc-8129-4cdc-9bab-b03b468a63c3")
 	)
+	(gr_text "MIC 1=+3V3"
+		(at 8 16.5 0)
+		(layer "F.SilkS")
+		(uuid "3d509be4-9033-4ae3-98be-fde1a1e25cd4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "OLED 1=+3V3"
+		(at 72 16.5 0)
+		(layer "F.SilkS")
+		(uuid "9407a373-0325-418a-ab4b-d85c62682375")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "1"
+		(at 19.2 16 0)
+		(layer "F.SilkS")
+		(uuid "18bcbc75-8857-4da3-b3d2-8bdb6655d815")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "1"
+		(at 42 16 0)
+		(layer "F.SilkS")
+		(uuid "766036c2-03e8-48fd-9e77-c962ef2f250c")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "SPK+  SPK-"
+		(at 72 54.5 0)
+		(layer "F.SilkS")
+		(uuid "07898981-1c30-4ce6-85e9-67b7722fb0a3")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
 	(gr_text "ANT KEEP OUT"
 		(at 34 78 0)
 		(layer "F.SilkS")
