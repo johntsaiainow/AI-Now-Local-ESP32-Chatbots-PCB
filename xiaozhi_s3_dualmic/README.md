@@ -30,6 +30,6 @@ The bottom edge is aligned to the USB-C mating face so a cable can enter. Do not
 
 ## Known limits
 
-- `+5V`, `USB_D-`, and `LCD_RES` neck to 0.15 mm beside the USB pads. A fab that requires 0.20 mm minimum will reject those segments.
-- Schematic footprint field for `SW1`/`SW2` still says `SW_SPST_PTS645`, which is not in KiCad 10. The placed PCB footprint is `Panasonic_EVQPUK_EVQPUB`. Order switches from the PCB footprint, not that schematic string.
+- Minimum copper is 0.15 mm. That is inside JLCPCB / PCBWay standard 5 mil (0.127 mm) capability. A shop that enforces 0.20 mm minimum will reject the USB-area segments on `+5V`, `USB_D-`, and `LCD_RES`.
+- `SW1` / `SW2` footprint is `Button_Switch_SMD:Panasonic_EVQPUK_EVQPUB` in both schematic and PCB.
 - No assembled-board test has been run.
