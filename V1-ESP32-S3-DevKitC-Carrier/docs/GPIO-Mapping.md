@@ -20,7 +20,7 @@ There is **no ESP32-S3-DevKitC-1 board target** in that firmware. The V1 candida
 | I2C_SDA | 41 | J3-7 |
 | BTN_VOL_UP_N | 40 | J3-8 |
 | BTN_VOL_DOWN_N | 39 | J3-9 |
-| BTN_WAKE_N | 0 | J3-14 |
+| BTN_WAKE_N | 21 | J3-18 |
 
 GPIO0 is a boot strap. The CrowPanel board file explicitly says not to use GPIO0 as a button.
 

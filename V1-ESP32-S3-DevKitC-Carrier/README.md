@@ -35,9 +35,9 @@ Candidate nets already labeled on the DevKit sockets, from the V1 spec and the E
 | I2C_SDA | J3-7 | GPIO41 |
 | BTN_VOL_UP_N | J3-8 | GPIO40 |
 | BTN_VOL_DOWN_N | J3-9 | GPIO39 |
-| BTN_WAKE_N | J3-14 | GPIO0 |
+| BTN_WAKE_N | J3-18 | GPIO21 |
 
-GPIO0 is a boot strap. Do not treat wake-on-GPIO0 as released.
+GPIO0 is left unconnected. Wake is GPIO21, not a boot strap.
 
 ## Wired in this pass
 
@@ -47,7 +47,7 @@ Global power labels and local signal labels join the DevKit sockets to the perip
 - `J4` OLED: 1 `+3V3`, 2 `GND`, 3 `I2C_SDA`, 4 `I2C_SCL`. `R1`/`R2` are 4.7 kΩ pull-ups. Remove them if the display module already has pull-ups.
 - `U1` MAX98357A: DIN is GPIO7. BCLK and LRCLK are shared with the microphone (`MIC_BCLK` GPIO5, `MIC_WS` GPIO4) because the firmware I2S driver has one clock pair. `SD_MODE` is strapped to `+3V3`, `GAIN` is open, `OUTP`/`OUTN` go to `J5`. `SPK-` is not grounded.
 - `C1`/`C2` are 100 nF on `+3V3`.
-- Buttons are active-low to `GND`, including wake on GPIO0.
+- Buttons are active-low to `GND`. Wake is GPIO21, not GPIO0.
 
 ## PCB placement
 

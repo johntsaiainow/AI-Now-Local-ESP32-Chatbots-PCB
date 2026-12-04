@@ -594,7 +594,7 @@
 
 (label "BTN_VOL_DOWN_N" (at 154.94 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a0ae67c3-f62c-457d-b9c6-2dc336735b48")) 
 
-(label "BTN_WAKE_N" (at 154.94 87.63 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f0e34f78-b056-474e-9a1a-015ebc788172")) 
+(label "BTN_WAKE_N" (at 154.94 97.79 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f0e34f78-b056-474e-9a1a-015ebc788172")) 
 
 (global_label "GND" (shape passive) (at 154.94 105.41 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "460409e0-0878-4b86-b445-8d4791e96abc")) 
 
@@ -618,7 +618,8 @@
 
 (global_label "GND" (shape passive) (at 190.5 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b508d754-dea7-4317-a051-b5ead4812825")) 
 
-(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (sheet_instances (path "/" (page "1"))) 
+(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (no_connect (at 154.94 87.63) (uuid "34068a9c-dd3e-46f2-9620-e069d9d6329f"))
+(sheet_instances (path "/" (page "1"))) 
 
 (symbol (lib_id "Connector:Conn_01x22_Socket") (at 39.37 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "1034821c-064e-4b52-8808-30a22f26674c") 
 

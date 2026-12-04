@@ -15,7 +15,8 @@ J3,6,GPIO42,42,I2C_SCL,candidate
 J3,7,GPIO41,41,I2C_SDA,candidate
 J3,8,GPIO40,40,BTN_VOL_UP_N,candidate
 J3,9,GPIO39,39,BTN_VOL_DOWN_N,candidate
-J3,14,GPIO0,0,BTN_WAKE_N,boot strap
+J3,14,GPIO0,0,,boot strap; no-connect
+J3,18,GPIO21,21,BTN_WAKE_N,wake button
 J3,11,GPIO37,37,,octal PSRAM on N16R8; do not use
 J3,12,GPIO36,36,,octal PSRAM on N16R8; do not use
 J3,13,GPIO35,35,,octal PSRAM on N16R8; do not use
