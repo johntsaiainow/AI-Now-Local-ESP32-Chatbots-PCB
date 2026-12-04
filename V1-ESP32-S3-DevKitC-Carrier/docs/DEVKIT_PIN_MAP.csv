@@ -1,0 +1,21 @@
+header,pin,name,gpio,net,note
+J1,1,3V3,,+3V3,regulator output
+J1,2,3V3,,+3V3,regulator output
+J1,3,RST,,EN,active low
+J1,4,GPIO4,4,MIC_WS,candidate
+J1,5,GPIO5,5,MIC_BCLK,candidate
+J1,6,GPIO6,6,MIC_DIN,candidate
+J1,7,GPIO7,7,AMP_DIN,candidate
+J1,8,GPIO15,15,AMP_BCLK,candidate
+J1,9,GPIO16,16,AMP_LRCLK,candidate
+J1,21,5V,,+5V,DevKit USB rail; do not back-feed
+J1,22,GND,,GND,
+J3,1,GND,,GND,
+J3,6,GPIO42,42,I2C_SCL,candidate
+J3,7,GPIO41,41,I2C_SDA,candidate
+J3,8,GPIO40,40,BTN_VOL_UP_N,candidate
+J3,9,GPIO39,39,BTN_VOL_DOWN_N,candidate
+J3,14,GPIO0,0,BTN_WAKE_N,boot strap
+J3,11,GPIO37,37,,octal PSRAM on N16R8; do not use
+J3,12,GPIO36,36,,octal PSRAM on N16R8; do not use
+J3,13,GPIO35,35,,octal PSRAM on N16R8; do not use
