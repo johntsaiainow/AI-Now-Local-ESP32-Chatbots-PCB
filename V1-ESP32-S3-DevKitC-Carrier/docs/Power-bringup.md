@@ -2,6 +2,12 @@
 
 U1 and peripherals share the DevKit 3.3 V rail. Do not assume the regulator's headline current is available at the sockets. Identify the exact DevKit PCB revision, regulator, thermal limits, USB source/cable and speaker impedance first.
 
+## Reference regulator and physical identification
+
+Espressif's [DevKitC-1 V1.1 schematic, 2022-11-30](https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20221130.pdf) identifies **U2 = SGM2212-3.3XKC3G/TR** (reference PDF SHA-256 `f116b5d9f1fdce126e9a63d8450388eb11295d8322d831502fbc9729442b72e4`). N16R8 identifies the module memory configuration, not the regulator or carrier revision. Photograph the actual board revision and U2 top marking before applying this reference. Regulator package thermal data and board-specific derating have not been verified.
+
+At an assumed 5.0 V regulator input, the amplifier load estimates below alone add about **0.41 W (8 Ω)** or **0.82 W (4 Ω)** of regulator dissipation, before radio or other loads. Use measured voltage at regulator input rather than nominal USB voltage for the final calculation. This is a thermal screening figure, not a junction-temperature prediction.
+
 ## Screening calculation
 
 For a resistive load and an ideal full-swing differential sine, Pout = 3.3²/(2R). Assuming 85% amplifier efficiency for illustration, Iamp = Pout/(0.85 × 3.3). These are continuous-tone scenarios, not a measured output rating, transient bound or guaranteed efficiency.
