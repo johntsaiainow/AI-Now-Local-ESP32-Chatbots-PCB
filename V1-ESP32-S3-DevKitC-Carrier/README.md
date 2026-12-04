@@ -43,7 +43,7 @@ GPIO0 is left unconnected. Wake is GPIO21, not a boot strap.
 
 ## Wired in this pass
 
-Global power labels and local signal labels join the DevKit sockets to the peripherals. Unused DevKit pins have no-connect flags. ERC: 0 violations. The unfiltered PCB check still reports warnings; see [PCB review](docs/PCB-review.rpt). Error-only parity is not a fabrication sign-off.
+Global power labels and local signal labels join the DevKit sockets to the peripherals. Unused DevKit pins have no-connect flags. ERC: 0 violations. The warning-inclusive PCB check at `1614180` reports zero violations, unconnected items and schematic parity issues; see [PCB review](docs/PCB-review.rpt). Physical fit and the [power budget and staged bring-up](docs/Power-bringup.md) remain open.
 
 - `J3` mic header: 1 `+3V3`, 2 `GND`, 3 `MIC_WS`, 4 `MIC_BCLK`, 5 `MIC_DIN`, 6 `GND` (L/R held low). Confirm against the actual mic breakout before ordering.
 - `J4` OLED: 1 `+3V3`, 2 `GND`, 3 `I2C_SDA`, 4 `I2C_SCL`. `R1`/`R2` are 4.7 kΩ pull-ups. Remove them if the display module already has pull-ups.
