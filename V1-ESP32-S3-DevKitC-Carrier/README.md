@@ -59,7 +59,7 @@ Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same
 ## Not done
 
 - Antenna keepout is a provisional box past pin 22, between the sockets. It is not a measured Espressif keepout.
-- Test points: `TP1` +3V3, `TP2` GND, `TP3` EN, `TP4` +5V. `+5V` is the DevKit USB rail, not a carrier supply.
+- Test points `TP1`–`TP4` are on both the schematic and the PCB. `+5V` is the DevKit USB rail, not a carrier supply.
 - DRC is clean for the placed nets, but this is not a fabrication release.
 - `U1` footprint is a placeholder header.
 - GPIO comparison is in `docs/GPIO-Mapping.md`. Firmware has no DevKitC-1 target, so the candidate nets were not changed.

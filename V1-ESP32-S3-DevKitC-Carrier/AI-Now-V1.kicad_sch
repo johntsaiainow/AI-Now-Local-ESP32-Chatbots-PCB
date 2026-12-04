@@ -504,7 +504,27 @@
 
 (xy 0 -1.27)) (stroke (width 0) (type default)) (fill (type none)))) 
 
-(symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))) 
+(symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "Connector:TestPoint" (pin_numbers (hide yes)) (pin_names (offset 0.762) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
+
+(property "Reference" "TP" (at 0 6.858 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "TestPoint" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "" (at 5.08 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 5.08 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "test point" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_keywords" "test point tp" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_fp_filters" "Pin* Test*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(symbol "TestPoint_0_1" (circle (center 0 3.302) (radius 0.762) (stroke (width 0) (type default)) (fill (type none)))) 
+
+(symbol "TestPoint_1_1" (pin passive line (at 0 0 90) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))) 
 
 (global_label "+3V3" (shape passive) (at 85.09 34.29 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "67563191-cadc-44f1-94e1-4db0386a0ed3")) 
 
@@ -566,7 +586,7 @@
 
 (global_label "+3V3" (shape passive) (at 34.29 57.15 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ddf605ab-66cc-44a1-a86d-05caad579628")) 
 
-(label "EN" (at 34.29 59.69 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92bed807-31a6-4a89-9536-d5cb057b0e4e")) 
+(global_label "EN" (shape passive) (at 34.29 59.69 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92bed807-31a6-4a89-9536-d5cb057b0e4e")) 
 
 (label "MIC_WS" (at 34.29 62.23 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2cebdef8-c58f-4c49-b48a-b4e5d190f222")) 
 
@@ -598,7 +618,7 @@
 
 (global_label "GND" (shape passive) (at 154.94 105.41 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "460409e0-0878-4b86-b445-8d4791e96abc")) 
 
-(global_label "GND" (shape passive) (at 154.94 107.95 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92053562-83d3-4d19-8434-86ef7839003b")) (no_connect (at 154.94 57.15) (uuid "9337e9fa-2d2c-4d1d-b599-61680690fac4")) (no_connect (at 154.94 59.69) (uuid "451b7385-09c0-42ea-805b-6cbd877d385e")) (no_connect (at 154.94 62.23) (uuid "4e3e702e-7b5d-4d22-afb2-6167f3e27b4d")) (no_connect (at 154.94 64.77) (uuid "42cc7fe2-bc9f-433b-8a6e-136dac5f6027")) (no_connect (at 154.94 77.47) (uuid "62eadf15-5f07-4085-b826-930c0b126081")) (no_connect (at 154.94 80.01) (uuid "2b64d56a-cbea-40a9-99d3-1855de0b0bdb")) (no_connect (at 154.94 82.55) (uuid "c07667be-7499-41fe-8b01-b63741622a0d")) (no_connect (at 154.94 85.09) (uuid "99d8d80e-4538-4ac3-b300-c6508aea18e5")) (no_connect (at 154.94 90.17) (uuid "a09874d6-9ac9-4e5c-9183-bceb3ffb0389")) (no_connect (at 154.94 92.71) (uuid "0db59b9f-e68c-4f21-b85b-93cbe80d75d9")) (no_connect (at 154.94 95.25) (uuid "01cc0646-e703-47fd-acf3-8de93961e56e")) (no_connect (at 154.94 97.79) (uuid "8a3db81a-0093-40d4-a416-74c2c55d5942")) (no_connect (at 154.94 100.33) (uuid "1134db74-1420-4ede-9aa7-dc1dc7a67bb3")) (no_connect (at 154.94 102.87) (uuid "dc66f8f4-2a83-4e5f-8055-2c5e7f9454a1")) 
+(global_label "GND" (shape passive) (at 154.94 107.95 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92053562-83d3-4d19-8434-86ef7839003b")) (no_connect (at 154.94 57.15) (uuid "9337e9fa-2d2c-4d1d-b599-61680690fac4")) (no_connect (at 154.94 59.69) (uuid "451b7385-09c0-42ea-805b-6cbd877d385e")) (no_connect (at 154.94 62.23) (uuid "4e3e702e-7b5d-4d22-afb2-6167f3e27b4d")) (no_connect (at 154.94 64.77) (uuid "42cc7fe2-bc9f-433b-8a6e-136dac5f6027")) (no_connect (at 154.94 77.47) (uuid "62eadf15-5f07-4085-b826-930c0b126081")) (no_connect (at 154.94 80.01) (uuid "2b64d56a-cbea-40a9-99d3-1855de0b0bdb")) (no_connect (at 154.94 82.55) (uuid "c07667be-7499-41fe-8b01-b63741622a0d")) (no_connect (at 154.94 85.09) (uuid "99d8d80e-4538-4ac3-b300-c6508aea18e5")) (no_connect (at 154.94 90.17) (uuid "a09874d6-9ac9-4e5c-9183-bceb3ffb0389")) (no_connect (at 154.94 92.71) (uuid "0db59b9f-e68c-4f21-b85b-93cbe80d75d9")) (no_connect (at 154.94 95.25) (uuid "01cc0646-e703-47fd-acf3-8de93961e56e"))  (no_connect (at 154.94 100.33) (uuid "1134db74-1420-4ede-9aa7-dc1dc7a67bb3")) (no_connect (at 154.94 102.87) (uuid "dc66f8f4-2a83-4e5f-8055-2c5e7f9454a1")) 
 
 (global_label "+3V3" (shape passive) (at 240.03 52.07 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d599549a-6b0c-4130-b566-df3c70561e56")) 
 
@@ -618,7 +638,10 @@
 
 (global_label "GND" (shape passive) (at 190.5 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b508d754-dea7-4317-a051-b5ead4812825")) 
 
-(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (no_connect (at 154.94 87.63) (uuid "34068a9c-dd3e-46f2-9620-e069d9d6329f"))
+(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (no_connect (at 154.94 87.63) (uuid "34068a9c-dd3e-46f2-9620-e069d9d6329f")) (global_label "+3V3" (shape passive) (at 49.53 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dfb2b769-1d7e-49f9-9f1f-7c20403c96f0"))
+(global_label "GND" (shape passive) (at 59.69 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "65bd5690-11d5-443c-af95-fee2e99fb173"))
+(global_label "EN" (shape passive) (at 69.85 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0395fb7f-ddb6-4879-a06e-8a5ff65e606b"))
+(global_label "+5V" (shape passive) (at 80.01 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b52b3e9-3100-4830-9b57-0d1bcbc01129"))
 (sheet_instances (path "/" (page "1"))) 
 
 (symbol (lib_id "Connector:Conn_01x22_Socket") (at 39.37 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "1034821c-064e-4b52-8808-30a22f26674c") 
@@ -831,4 +854,52 @@
 
 (property "Datasheet" "" (at 185.42000000000002 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Description" "Special symbol for telling ERC where power comes from" (at 185.42000000000002 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "becc9ab2-ed94-402e-b5f8-51dbde550e20")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "#FLG2") (unit 1))))))
+(property "Description" "Special symbol for telling ERC where power comes from" (at 185.42000000000002 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "becc9ab2-ed94-402e-b5f8-51dbde550e20")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "#FLG2") (unit 1))))) 
+
+(symbol (lib_id "Connector:TestPoint") (at 49.53 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "98ef5f14-8c99-4a78-8038-353ca732e816") 
+
+(property "Reference" "TP1" (at 52.07 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "TP_+3V3" (at 52.07 151.13000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 54.61 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "" (at 54.61 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "test point" (at 49.53 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6cf59ecd-1675-4fdd-bf83-171c769a083f")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP1") (unit 1))))) 
+
+(symbol (lib_id "Connector:TestPoint") (at 59.69 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d3da6ee0-6562-4084-a9f5-f3c2c3126be6") 
+
+(property "Reference" "TP2" (at 62.23 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "TP_GND" (at 62.23 151.13000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 64.77 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "" (at 64.77 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "test point" (at 59.69 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0f7e497c-9649-48cb-a5aa-36d09465c9ad")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP2") (unit 1))))) 
+
+(symbol (lib_id "Connector:TestPoint") (at 69.85 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9e35e52c-6d3e-49ac-ae72-e69588e5b405") 
+
+(property "Reference" "TP3" (at 72.39 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "TP_EN" (at 72.39 151.13000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 74.92999999999999 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "" (at 74.92999999999999 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "test point" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d1d6a099-8efe-4597-a19d-d7843142ac86")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP3") (unit 1))))) 
+
+(symbol (lib_id "Connector:TestPoint") (at 80.01 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9d7fdbfa-fece-4fbb-86eb-03f0be7ebf43") 
+
+(property "Reference" "TP4" (at 82.55000000000001 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "TP_+5V" (at 82.55000000000001 151.13000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 85.09 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "" (at 85.09 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "test point" (at 80.01 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fa03c906-cf86-412e-a429-06818ba1aa8b")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP4") (unit 1))))))
