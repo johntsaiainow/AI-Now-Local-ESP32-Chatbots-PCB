@@ -1,5 +1,7 @@
 # AI-Now V1 — ESP32-S3-DevKitC-1 carrier
 
+**Fabrication hold — I2S clock pin conflict.** The exported schematic netlist and PCB both connect `MIC_BCLK` to J1.5 (GPIO5) **and** J1.8 (GPIO15), and `MIC_WS` to J1.4 (GPIO4) **and** J1.9 (GPIO16). Driving either pair to opposing levels risks output contention. The table below is not a safe firmware pin assignment. Before fabrication, disconnect J1.8 and J1.9 in both designs and verify the clock nets still reach J3 and U1. Clean ERC/DRC alone does not check this intent.
+
 New KiCad project. Not the `xiaozhi_s3_dualmic` board, and not a fabrication release.
 
 Open `AI-Now-V1.kicad_pro` in KiCad 10.
