@@ -27,7 +27,7 @@ This repository is the **hardware companion to [Osiris (AI-Now ESP32 Local AI Ch
 | What you want to see | Where to go | Current state |
 |---|---|---|
 | The standard voice carrier | [V1 ESP32-S3-DevKitC-1](V1-ESP32-S3/README.md) | Two-layer, 44-pin carrier specification and mechanical baseline; not fabrication-ready |
-| A KiCad schematic and routed board example | [Independent S3 dual-mic snapshot](xiaozhi_s3_dualmic/README.md) | Published engineering snapshot, separate from the V1–V5 plan; not a fabrication release |
+| A KiCad schematic and routed board example | [Independent S3 dual-mic snapshot](xiaozhi_s3_dualmic/README.md) | Gerbers, drill, BOM, and centroid are in that directory. DRC-clean in KiCad; not yet built or electrically tested |
 | How the platform will expand | [V1–V5 family matrix](#five-main-hardware-families) | Proposed families spanning compact voice endpoints through advanced and cellular variants |
 
 <p align="center">
