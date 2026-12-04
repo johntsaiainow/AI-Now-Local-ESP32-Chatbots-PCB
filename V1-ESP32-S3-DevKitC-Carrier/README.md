@@ -40,8 +40,16 @@ Local labels join the DevKit sockets to the peripherals. This is a candidate net
 - `C1`/`C2` are 100 nF on `+3V3`.
 - Buttons are active-low to `GND`, including wake on GPIO0.
 
+## PCB placement
+
+Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same end, row spacing **22.86 mm**. That number is the Espressif footprint reference, not a measurement of a board in hand.
+
+Mic, OLED, speaker, buttons, pull-ups, and decoupling capacitors are placed. `U1` is not on the PCB yet: the schematic symbol is a breakout, and no module footprint has been chosen.
+
+A B.Cu GND pour is drawn and not a finished plane. Nothing is routed.
+
 ## Not done
 
-- No PCB footprints placed, no routing, no Gerbers.
-- Header row spacing 22.86 mm is from the Espressif footprint reference and still needs a physical check.
+- No routing, no Gerbers.
+- Physical DevKit check still required.
 - Power budget is not measured.

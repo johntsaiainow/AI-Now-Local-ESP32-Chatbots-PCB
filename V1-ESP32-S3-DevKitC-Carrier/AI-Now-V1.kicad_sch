@@ -524,10 +524,11 @@
 
 (label "BTN_WAKE_N" (at 274.32 119.38 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b3a0e1b6-6991-4e5a-b34b-053315a5f4d3")) 
 
-(label "GND" (at 284.48 119.38 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e00d3031-4c35-410b-bf1c-b14628b9bb17")) (label "+3V3" (at 209.55 142.24 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4e97b9b4-4aea-4fc4-9e7d-c83f8830e32b"))
-(label "GND" (at 209.55 147.32 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f63fe24f-d16b-4e76-935e-f5dc526d7320"))
-(no_connect (at 193.675 165.1) (uuid "d88de733-0338-46e9-9c99-152943f4fdc7"))
-(sheet_instances (path "/" (page "1"))) 
+(label "GND" (at 284.48 119.38 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e00d3031-4c35-410b-bf1c-b14628b9bb17")) 
+
+(label "+3V3" (at 209.55 142.24 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4e97b9b4-4aea-4fc4-9e7d-c83f8830e32b")) 
+
+(label "GND" (at 209.55 147.32 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f63fe24f-d16b-4e76-935e-f5dc526d7320")) (no_connect (at 193.675 165.1) (uuid "d88de733-0338-46e9-9c99-152943f4fdc7")) (sheet_instances (path "/" (page "1"))) 
 
 (symbol (lib_id "Connector:Conn_01x22_Socket") (at 39.37 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "1034821c-064e-4b52-8808-30a22f26674c") 
 
@@ -563,7 +564,7 @@
 
 (property "Value" "MIC" (at 82.55000000000001 40.64 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 80.01 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 80.01 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 80.01 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -577,7 +578,7 @@
 
 (property "Value" "OLED" (at 222.25 40.64 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 219.71 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 219.71 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 219.71 39.37 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -591,7 +592,7 @@
 
 (property "Value" "SPK" (at 222.25 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 219.71 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -615,7 +616,7 @@
 
 (property "Value" "VOL_UP" (at 281.94 81.28 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 279.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUK_EVQPUB" (at 279.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 279.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -627,7 +628,7 @@
 
 (property "Value" "VOL_DOWN" (at 281.94 101.6 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 279.4 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUK_EVQPUB" (at 279.4 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 279.4 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -639,7 +640,7 @@
 
 (property "Value" "WAKE_BOOT" (at 281.94 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 279.4 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUK_EVQPUB" (at 279.4 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 279.4 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -651,7 +652,7 @@
 
 (property "Value" "4.7k" (at 242.57 55.88 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 240.03 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 240.03 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 240.03 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -663,7 +664,7 @@
 
 (property "Value" "4.7k" (at 252.73 55.88 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 250.19 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 250.19 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 250.19 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -675,7 +676,7 @@
 
 (property "Value" "100n" (at 102.87 55.88 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 100.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 100.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 100.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
@@ -699,7 +700,7 @@
 
 (property "Value" "100n" (at 212.09 146.05 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 209.55 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 209.55 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 209.55 144.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
