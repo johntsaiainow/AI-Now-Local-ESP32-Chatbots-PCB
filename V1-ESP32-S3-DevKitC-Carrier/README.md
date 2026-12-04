@@ -32,7 +32,7 @@ GPIO0 is a boot strap. Do not treat wake-on-GPIO0 as released.
 
 ## Wired in this pass
 
-Local labels join the DevKit sockets to the peripherals. This is a candidate netlist, not a checked module pinout.
+Global power labels and local signal labels join the DevKit sockets to the peripherals. Unused DevKit pins have no-connect flags. ERC errors are cleared; three warnings remain (`EN` and `+5V` are single-pin, and the amplifier symbol is off the 1.27 mm grid). This is still a candidate netlist, not a checked module pinout.
 
 - `J3` mic header: 1 `+3V3`, 2 `GND`, 3 `MIC_WS`, 4 `MIC_BCLK`, 5 `MIC_DIN`, 6 `GND` (L/R held low). Confirm against the actual mic breakout before ordering.
 - `J4` OLED: 1 `+3V3`, 2 `GND`, 3 `I2C_SDA`, 4 `I2C_SCL`. `R1`/`R2` are 4.7 kΩ pull-ups. Remove them if the display module already has pull-ups.
