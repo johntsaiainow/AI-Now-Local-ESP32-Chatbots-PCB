@@ -4,6 +4,15 @@ New KiCad project. Not the `xiaozhi_s3_dualmic` board, and not a fabrication rel
 
 Open `AI-Now-V1.kicad_pro` in KiCad 10.
 
+## Snapshots
+
+![Schematic](images/schematic.png)
+
+![PCB top](images/pcb-top.png)
+
+![PCB 3D](images/pcb-3d.png)
+
+
 ## What is placed
 
 - `J1`: socket for Espressif DevKit header J1 (3V3 side), 1×22.
