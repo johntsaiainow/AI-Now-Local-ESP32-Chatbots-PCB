@@ -6,8 +6,8 @@ J1,4,GPIO4,4,MIC_WS,candidate
 J1,5,GPIO5,5,MIC_BCLK,candidate
 J1,6,GPIO6,6,MIC_DIN,candidate
 J1,7,GPIO7,7,AMP_DIN,candidate
-J1,8,GPIO15,15,AMP_BCLK,candidate
-J1,9,GPIO16,16,AMP_LRCLK,candidate
+J1,8,GPIO15,15,NC,unused
+J1,9,GPIO16,16,NC,unused
 J1,21,5V,,+5V,DevKit USB rail; do not back-feed
 J1,22,GND,,GND,
 J3,1,GND,,GND,

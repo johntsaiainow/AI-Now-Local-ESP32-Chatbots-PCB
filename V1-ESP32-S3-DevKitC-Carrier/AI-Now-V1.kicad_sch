@@ -596,9 +596,9 @@
 
 (label "AMP_DIN" (at 34.29 69.85 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "eb5bb3c2-e35d-4648-b2ee-fcb70e6461c0")) 
 
-(label "MIC_BCLK" (at 34.29 72.39 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a9550c7c-f6b1-49fd-846c-ad9e6fcddc17")) 
+(no_connect (at 34.29 72.39) (uuid "a9550c7c-f6b1-49fd-846c-ad9e6fcddc17")) 
 
-(label "MIC_WS" (at 34.29 74.93 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1c356cba-9385-4a20-9612-6646fb4875b2")) 
+(no_connect (at 34.29 74.93) (uuid "1c356cba-9385-4a20-9612-6646fb4875b2")) 
 
 (global_label "+5V" (shape passive) (at 34.29 105.41 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ce459d04-3ce0-4137-bd57-18c99caf4ef8")) 
 

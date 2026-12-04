@@ -14,8 +14,8 @@ There is **no ESP32-S3-DevKitC-1 board target** in that firmware. The V1 candida
 | MIC_BCLK | 5 | J1-5 |
 | MIC_DIN | 6 | J1-6 |
 | AMP_DIN | 7 | J1-7 |
-| AMP_BCLK | 15 | J1-8 |
-| AMP_LRCLK | 16 | J1-9 |
+| NC | 15 | J1-8 |
+| NC | 16 | J1-9 |
 | I2C_SCL | 42 | J3-6 |
 | I2C_SDA | 41 | J3-7 |
 | BTN_VOL_UP_N | 40 | J3-8 |
