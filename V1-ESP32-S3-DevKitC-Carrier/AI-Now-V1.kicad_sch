@@ -322,7 +322,7 @@
 
 (rectangle (start -3.175 6.35) (end 3.175 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) 
 
-(symbol "MAX98357A_Breakout_1_1" (pin input line (at -5.715 5.08 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -5.715 2.54 0) (length 2.54) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -5.715 0.0 0) (length 2.54) (name "LRCLK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -5.715 -2.54 0) (length 2.54) (name "SD_MODE" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at -5.715 -5.08 0) (length 2.54) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin output line (at 5.715 -1.27 180) (length 2.54) (name "OUTP" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin output line (at 5.715 1.27 180) (length 2.54) (name "OUTN" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 8.89 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+(symbol "MAX98357A_Breakout_1_1" (pin input line (at -6.35 5.08 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 2.54 0) (length 2.54) (name "BCLK" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 0.0 0) (length 2.54) (name "LRCLK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -2.54 0) (length 2.54) (name "SD_MODE" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at -6.35 -5.08 0) (length 2.54) (name "GAIN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin output line (at 6.35 -1.27 180) (length 2.54) (name "OUTP" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin output line (at 6.35 1.27 180) (length 2.54) (name "OUTN" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 8.89 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0.0 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
 
 (symbol "Switch:SW_Push" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
 
@@ -550,17 +550,17 @@
 
 (label "SPK-" (at 224.79 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cbaa2d8a-a4f2-4b45-8df0-4bfbe2158a9b")) 
 
-(label "AMP_DIN" (at 193.675 154.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f905647-77a6-4f2a-8494-b80054372dd4")) 
+(label "AMP_DIN" (at 193.04 154.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f905647-77a6-4f2a-8494-b80054372dd4")) 
 
-(label "MIC_BCLK" (at 193.675 157.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6eb1b8d-17b2-4c97-ba2c-afd920960ce3")) 
+(label "MIC_BCLK" (at 193.04 157.48 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6eb1b8d-17b2-4c97-ba2c-afd920960ce3")) 
 
-(label "MIC_WS" (at 193.675 160.02 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f2eef759-37b8-40fc-bdb2-fd07aa1e4655")) 
+(label "MIC_WS" (at 193.04 160.02 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f2eef759-37b8-40fc-bdb2-fd07aa1e4655")) 
 
-(global_label "+3V3" (shape passive) (at 193.675 162.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d13373e-5bc5-4d0d-afaf-d5874123fa60")) 
+(global_label "+3V3" (shape passive) (at 193.04 162.56 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8d13373e-5bc5-4d0d-afaf-d5874123fa60")) 
 
-(label "SPK+" (at 205.105 161.29 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "365683f7-a9c4-46a8-a8fe-aadb737c2c06")) 
+(label "SPK+" (at 205.74 161.29 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "365683f7-a9c4-46a8-a8fe-aadb737c2c06")) 
 
-(label "SPK-" (at 205.105 158.75 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "66fb0f21-4a10-4de6-a4e5-150458297006")) 
+(label "SPK-" (at 205.74 158.75 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "66fb0f21-4a10-4de6-a4e5-150458297006")) 
 
 (global_label "+3V3" (shape passive) (at 199.39 151.13 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c495ba28-8815-4937-b3ba-375485650a58")) 
 
@@ -580,7 +580,7 @@
 
 (global_label "+3V3" (shape passive) (at 209.55 142.24 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4e97b9b4-4aea-4fc4-9e7d-c83f8830e32b")) 
 
-(global_label "GND" (shape passive) (at 209.55 147.32 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f63fe24f-d16b-4e76-935e-f5dc526d7320")) (no_connect (at 193.675 165.1) (uuid "d88de733-0338-46e9-9c99-152943f4fdc7")) 
+(global_label "GND" (shape passive) (at 209.55 147.32 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f63fe24f-d16b-4e76-935e-f5dc526d7320")) (no_connect (at 193.04 165.1) (uuid "d88de733-0338-46e9-9c99-152943f4fdc7")) 
 
 (global_label "+3V3" (shape passive) (at 34.29 54.61 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2eb2a0bc-fb36-4750-9f3d-42fa1b1e2b93")) 
 
@@ -618,7 +618,7 @@
 
 (global_label "GND" (shape passive) (at 154.94 105.41 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "460409e0-0878-4b86-b445-8d4791e96abc")) 
 
-(global_label "GND" (shape passive) (at 154.94 107.95 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92053562-83d3-4d19-8434-86ef7839003b")) (no_connect (at 154.94 57.15) (uuid "9337e9fa-2d2c-4d1d-b599-61680690fac4")) (no_connect (at 154.94 59.69) (uuid "451b7385-09c0-42ea-805b-6cbd877d385e")) (no_connect (at 154.94 62.23) (uuid "4e3e702e-7b5d-4d22-afb2-6167f3e27b4d")) (no_connect (at 154.94 64.77) (uuid "42cc7fe2-bc9f-433b-8a6e-136dac5f6027")) (no_connect (at 154.94 77.47) (uuid "62eadf15-5f07-4085-b826-930c0b126081")) (no_connect (at 154.94 80.01) (uuid "2b64d56a-cbea-40a9-99d3-1855de0b0bdb")) (no_connect (at 154.94 82.55) (uuid "c07667be-7499-41fe-8b01-b63741622a0d")) (no_connect (at 154.94 85.09) (uuid "99d8d80e-4538-4ac3-b300-c6508aea18e5")) (no_connect (at 154.94 90.17) (uuid "a09874d6-9ac9-4e5c-9183-bceb3ffb0389")) (no_connect (at 154.94 92.71) (uuid "0db59b9f-e68c-4f21-b85b-93cbe80d75d9")) (no_connect (at 154.94 95.25) (uuid "01cc0646-e703-47fd-acf3-8de93961e56e"))  (no_connect (at 154.94 100.33) (uuid "1134db74-1420-4ede-9aa7-dc1dc7a67bb3")) (no_connect (at 154.94 102.87) (uuid "dc66f8f4-2a83-4e5f-8055-2c5e7f9454a1")) 
+(global_label "GND" (shape passive) (at 154.94 107.95 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92053562-83d3-4d19-8434-86ef7839003b")) (no_connect (at 154.94 57.15) (uuid "9337e9fa-2d2c-4d1d-b599-61680690fac4")) (no_connect (at 154.94 59.69) (uuid "451b7385-09c0-42ea-805b-6cbd877d385e")) (no_connect (at 154.94 62.23) (uuid "4e3e702e-7b5d-4d22-afb2-6167f3e27b4d")) (no_connect (at 154.94 64.77) (uuid "42cc7fe2-bc9f-433b-8a6e-136dac5f6027")) (no_connect (at 154.94 77.47) (uuid "62eadf15-5f07-4085-b826-930c0b126081")) (no_connect (at 154.94 80.01) (uuid "2b64d56a-cbea-40a9-99d3-1855de0b0bdb")) (no_connect (at 154.94 82.55) (uuid "c07667be-7499-41fe-8b01-b63741622a0d")) (no_connect (at 154.94 85.09) (uuid "99d8d80e-4538-4ac3-b300-c6508aea18e5")) (no_connect (at 154.94 90.17) (uuid "a09874d6-9ac9-4e5c-9183-bceb3ffb0389")) (no_connect (at 154.94 92.71) (uuid "0db59b9f-e68c-4f21-b85b-93cbe80d75d9")) (no_connect (at 154.94 95.25) (uuid "01cc0646-e703-47fd-acf3-8de93961e56e")) (no_connect (at 154.94 100.33) (uuid "1134db74-1420-4ede-9aa7-dc1dc7a67bb3")) (no_connect (at 154.94 102.87) (uuid "dc66f8f4-2a83-4e5f-8055-2c5e7f9454a1")) 
 
 (global_label "+3V3" (shape passive) (at 240.03 52.07 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d599549a-6b0c-4130-b566-df3c70561e56")) 
 
@@ -638,11 +638,15 @@
 
 (global_label "GND" (shape passive) (at 190.5 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b508d754-dea7-4317-a051-b5ead4812825")) 
 
-(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (no_connect (at 154.94 87.63) (uuid "34068a9c-dd3e-46f2-9620-e069d9d6329f")) (global_label "+3V3" (shape passive) (at 49.53 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dfb2b769-1d7e-49f9-9f1f-7c20403c96f0"))
-(global_label "GND" (shape passive) (at 59.69 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "65bd5690-11d5-443c-af95-fee2e99fb173"))
-(global_label "EN" (shape passive) (at 69.85 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0395fb7f-ddb6-4879-a06e-8a5ff65e606b"))
-(global_label "+5V" (shape passive) (at 80.01 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b52b3e9-3100-4830-9b57-0d1bcbc01129"))
-(sheet_instances (path "/" (page "1"))) 
+(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (no_connect (at 154.94 87.63) (uuid "34068a9c-dd3e-46f2-9620-e069d9d6329f")) 
+
+(global_label "+3V3" (shape passive) (at 49.53 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dfb2b769-1d7e-49f9-9f1f-7c20403c96f0")) 
+
+(global_label "GND" (shape passive) (at 59.69 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "65bd5690-11d5-443c-af95-fee2e99fb173")) 
+
+(global_label "EN" (shape passive) (at 69.85 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0395fb7f-ddb6-4879-a06e-8a5ff65e606b")) 
+
+(global_label "+5V" (shape passive) (at 80.01 149.86 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b52b3e9-3100-4830-9b57-0d1bcbc01129")) (sheet_instances (path "/" (page "1"))) 
 
 (symbol (lib_id "Connector:Conn_01x22_Socket") (at 39.37 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "1034821c-064e-4b52-8808-30a22f26674c") 
 
