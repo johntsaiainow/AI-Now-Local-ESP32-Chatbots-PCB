@@ -842,7 +842,7 @@
 
 (property "Description" "Special symbol for telling ERC where power comes from" (at 185.42000000000002 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "becc9ab2-ed94-402e-b5f8-51dbde550e20")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "#FLG2") (unit 1))))) 
 
-(symbol (lib_id "Connector:TestPoint") (at 49.53 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "98ef5f14-8c99-4a78-8038-353ca732e816") 
+(symbol (lib_id "Connector:TestPoint") (at 49.53 149.86 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "98ef5f14-8c99-4a78-8038-353ca732e816") 
 
 (property "Reference" "TP1" (at 52.07 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -854,7 +854,7 @@
 
 (property "Description" "test point" (at 49.53 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6cf59ecd-1675-4fdd-bf83-171c769a083f")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP1") (unit 1))))) 
 
-(symbol (lib_id "Connector:TestPoint") (at 59.69 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d3da6ee0-6562-4084-a9f5-f3c2c3126be6") 
+(symbol (lib_id "Connector:TestPoint") (at 59.69 149.86 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d3da6ee0-6562-4084-a9f5-f3c2c3126be6") 
 
 (property "Reference" "TP2" (at 62.23 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -866,7 +866,7 @@
 
 (property "Description" "test point" (at 59.69 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0f7e497c-9649-48cb-a5aa-36d09465c9ad")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP2") (unit 1))))) 
 
-(symbol (lib_id "Connector:TestPoint") (at 69.85 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9e35e52c-6d3e-49ac-ae72-e69588e5b405") 
+(symbol (lib_id "Connector:TestPoint") (at 69.85 149.86 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9e35e52c-6d3e-49ac-ae72-e69588e5b405") 
 
 (property "Reference" "TP3" (at 72.39 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -878,7 +878,7 @@
 
 (property "Description" "test point" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d1d6a099-8efe-4597-a19d-d7843142ac86")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "TP3") (unit 1))))) 
 
-(symbol (lib_id "Connector:TestPoint") (at 80.01 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9d7fdbfa-fece-4fbb-86eb-03f0be7ebf43") 
+(symbol (lib_id "Connector:TestPoint") (at 80.01 149.86 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "9d7fdbfa-fece-4fbb-86eb-03f0be7ebf43") 
 
 (property "Reference" "TP4" (at 82.55000000000001 148.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
