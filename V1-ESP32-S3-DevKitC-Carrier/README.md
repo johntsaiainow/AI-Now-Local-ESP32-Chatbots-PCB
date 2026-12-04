@@ -30,8 +30,18 @@ Candidate nets already labeled on the DevKit sockets, from the V1 spec and the E
 
 GPIO0 is a boot strap. Do not treat wake-on-GPIO0 as released.
 
+## Wired in this pass
+
+Local labels join the DevKit sockets to the peripherals. This is a candidate netlist, not a checked module pinout.
+
+- `J3` mic header: 1 `+3V3`, 2 `GND`, 3 `MIC_WS`, 4 `MIC_BCLK`, 5 `MIC_DIN`, 6 `GND` (L/R held low). Confirm against the actual mic breakout before ordering.
+- `J4` OLED: 1 `+3V3`, 2 `GND`, 3 `I2C_SDA`, 4 `I2C_SCL`. `R1`/`R2` are 4.7 kΩ pull-ups. Remove them if the display module already has pull-ups.
+- `U1` MAX98357A: DIN/BCLK/LRCLK from the candidate GPIOs, `SD_MODE` strapped to `+3V3`, `GAIN` left open, `OUTP`/`OUTN` to `J5`. `SPK-` is not grounded.
+- `C1`/`C2` are 100 nF on `+3V3`.
+- Buttons are active-low to `GND`, including wake on GPIO0.
+
 ## Not done
 
-- Peripheral pins are not wired to those labels yet.
-- No PCB placement, routing, Gerbers, or measured power budget.
+- No PCB footprints placed, no routing, no Gerbers.
 - Header row spacing 22.86 mm is from the Espressif footprint reference and still needs a physical check.
+- Power budget is not measured.
