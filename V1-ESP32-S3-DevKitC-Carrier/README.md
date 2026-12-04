@@ -44,12 +44,13 @@ Global power labels and local signal labels join the DevKit sockets to the perip
 
 Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same end, row spacing **22.86 mm**. That number is the Espressif footprint reference, not a measurement of a board in hand.
 
-Mic, OLED, speaker, buttons, pull-ups, and decoupling capacitors are placed. `U1` is not on the PCB yet: the schematic symbol is a breakout, and no module footprint has been chosen.
+`U1` is placed as a 1×9 2.54 mm header, not a MAX98357A module. That is a temporary breakout footprint until the real module is chosen. Signal nets between the placed parts were autorouted. KiCad DRC after the GND refill is the check recorded in the commit message.
 
-A B.Cu GND pour is drawn and not a finished plane. Nothing is routed.
 
 ## Not done
 
-- No routing, no Gerbers.
+- DRC is clean for the placed nets, but this is not a fabrication release.
+- `U1` footprint is a placeholder header.
 - Physical DevKit check still required.
 - Power budget is not measured.
+- No Gerbers.

@@ -610,11 +610,15 @@
 
 (global_label "+3V3" (shape passive) (at 100.33 52.07 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4c5121bf-5808-4c45-b9e1-e19c66b9f620")) 
 
-(global_label "GND" (shape passive) (at 100.33 57.15 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e879cd72-9b64-4462-ab73-54ac08b023f7")) (global_label "+3V3" (shape passive) (at 30.48 54.61 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c791a59a-198a-4768-8469-48d91c200843"))
-(global_label "+3V3" (shape passive) (at 30.48 49.53 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "310a894f-d4a3-410a-8305-77c729a0c5c8"))
-(global_label "GND" (shape passive) (at 190.5 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b508d754-dea7-4317-a051-b5ead4812825"))
-(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75"))
-(sheet_instances (path "/" (page "1"))) 
+(global_label "GND" (shape passive) (at 100.33 57.15 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e879cd72-9b64-4462-ab73-54ac08b023f7")) 
+
+(global_label "+3V3" (shape passive) (at 30.48 54.61 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c791a59a-198a-4768-8469-48d91c200843")) 
+
+(global_label "+3V3" (shape passive) (at 30.48 49.53 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "310a894f-d4a3-410a-8305-77c729a0c5c8")) 
+
+(global_label "GND" (shape passive) (at 190.5 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b508d754-dea7-4317-a051-b5ead4812825")) 
+
+(global_label "GND" (shape passive) (at 185.42 175.26 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f790423-b0ec-41b0-ab7f-b329f4ee2a75")) (sheet_instances (path "/" (page "1"))) 
 
 (symbol (lib_id "Connector:Conn_01x22_Socket") (at 39.37 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "1034821c-064e-4b52-8808-30a22f26674c") 
 
@@ -692,7 +696,7 @@
 
 (property "Value" "MAX98357A" (at 201.93 161.29000000000002 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
-(property "Footprint" "" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
 (property "Datasheet" "" (at 199.39000000000001 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8e76b47c-ccc5-4989-9e29-ffc3830f1c3f")) (pin "2" (uuid "069154c6-305f-415f-8cfc-153df1521947")) (pin "3" (uuid "71357550-83ec-48c4-b8da-e2d9648467dc")) (pin "4" (uuid "f12c47cb-7820-4831-8d3c-cb99666d39e8")) (pin "5" (uuid "8261938e-5852-499b-ac0e-1bc1e4a2c189")) (pin "8" (uuid "e4a399f3-1dc5-4459-afc5-dff5a95341c3")) (pin "9" (uuid "26dac3ef-d4d7-4100-b9cf-c88543936838")) (pin "6" (uuid "61a52551-283b-436f-b00c-3802e9665a73")) (pin "7" (uuid "72c760f6-aa9a-4657-94f2-6fc5a135b3c8")) (instances (project "AI-Now-V1" (path "/c1a0v100-0000-4000-8000-000000000001" (reference "U1") (unit 1))))) 
 
