@@ -55,7 +55,7 @@ Global power labels and local signal labels join the DevKit sockets to the perip
 
 Board outline is 90 × 85 mm. `J1` and `J2` are 1×22 sockets, pin 1 at the same end, row spacing **22.86 mm**. That number is the Espressif footprint reference, not a measurement of a board in hand.
 
-`U1` is placed as a 1×9 2.54 mm header, not a MAX98357A module. That is a temporary breakout footprint until the real module is chosen. Signal nets between the placed parts were autorouted. KiCad DRC after the GND refill is the check recorded in the commit message.
+`U1` is placed as a 1×9 2.54 mm header, not a MAX98357A module. The selected module is [Adafruit PID 3006](https://www.adafruit.com/product/3006). The approved design connects the speaker directly to the module terminal and removes carrier J5. Neither change has been implemented in CAD yet. Match the purchased revision against the [vendor board files](https://github.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/tree/c7cf21b) before replacing the temporary footprint. Signal nets between the placed parts were autorouted. KiCad DRC after the GND refill is the check recorded in the commit message.
 
 
 ## Not done
